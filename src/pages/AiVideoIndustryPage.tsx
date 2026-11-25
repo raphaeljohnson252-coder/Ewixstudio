@@ -1,6 +1,10 @@
 import { useEffect, useState } from 'react';
-import { Check, Maximize2 } from 'lucide-react';
+import { Check, Maximize2, Snowflake } from 'lucide-react';
+import festiveCandlesBackdrop from '../assets/images/bg_festive_candles_obsidian_1795565475179.jpg';
+import festiveGiftsBackdrop from '../assets/images/bg_festive_gifts_obsidian_1795565476100.jpg';
+import festiveWinterShopBackdrop from '../assets/images/bg_festive_winter_shop_obsidian_1795565475059.jpg';
 import videosBackdrop from '../assets/images/bg_videos_obsidian_1794871450112.jpg';
+import { FestiveSnowfall } from '../components/FestiveSnowfall';
 import {
   HeroEntrance,
   MagneticWrap,
@@ -20,6 +24,12 @@ import {
   VideoSample,
 } from '../data/siteContent';
 import { RouteLink } from '../router';
+
+const FESTIVE_ONLINE_SHOP_BACKDROPS = [
+  festiveGiftsBackdrop,
+  festiveCandlesBackdrop,
+  festiveWinterShopBackdrop,
+];
 
 interface AiVideoIndustryPageProps {
   industry: AiVideoIndustryConfig;
@@ -66,17 +76,22 @@ export function AiVideoIndustryPage({ industry }: AiVideoIndustryPageProps) {
     industry.sampleCaption ??
     "Sample concept. I'll make a version with your business name, services and photos.";
   const howItWorksSteps = industry.howItWorksSteps ?? HOW_IT_WORKS_STEPS;
+  const isFestivePage = industry.slug === 'online-shops';
+  const heroBackdrops = isFestivePage
+    ? FESTIVE_ONLINE_SHOP_BACKDROPS
+    : [videosBackdrop];
   const otherIndustries = PUBLISHED_AI_VIDEO_INDUSTRIES.filter(
     (item) => item.slug !== industry.slug
   );
 
   return (
-    <div>
+    <div className="relative">
+      {isFestivePage && <FestiveSnowfall />}
       {/* Hero + Video right at top */}
       <section className="relative overflow-hidden">
         <PageHeroBackdrop
-          images={[videosBackdrop]}
-          intervalMs={7500}
+          images={heroBackdrops}
+          intervalMs={isFestivePage ? 6000 : 7500}
         />
         <div className="relative mx-auto max-w-6xl px-4 pt-8 pb-14 sm:px-6 sm:pt-12 sm:pb-20 lg:px-8">
           {/* Breadcrumb */}
@@ -302,9 +317,15 @@ export function AiVideoIndustryPage({ industry }: AiVideoIndustryPageProps) {
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
           <RevealBlock>
             {industry.seasonalNotice && (
-              <div className="mb-10 rounded-lg border border-ivory-border bg-ivory px-5 py-4 dark:border-obsidian-border dark:bg-obsidian">
-                <h2 className="font-display text-base font-semibold text-ink dark:text-[#F5F4F0]">
-                  {industry.seasonalNotice.heading}
+              <div className="mb-10 rounded-lg border border-champagne/40 bg-ivory px-5 py-4 dark:border-champagne/35 dark:bg-obsidian">
+                <h2 className="flex items-center gap-2 font-display text-base font-semibold text-ink dark:text-[#F5F4F0]">
+                  {isFestivePage && (
+                    <Snowflake
+                      className="h-4 w-4 shrink-0 text-champagne-deep dark:text-champagne-light"
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span>{industry.seasonalNotice.heading}</span>
                 </h2>
                 <p className="mt-1 text-sm leading-relaxed text-ink-muted dark:text-[#C8C6BE]">
                   {industry.seasonalNotice.text}
