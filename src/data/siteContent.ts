@@ -966,6 +966,22 @@ export const VIDEO_SAMPLES: VideoSample[] = [
     aspectRatio: '16:9',
   },
   {
+    id: 'online-shops-promo',
+    title: 'Seasonal Product Video Promo',
+    category: 'Online Shops & Gift Brands',
+    length: '30s',
+    whereUsed: 'Product pages, Instagram, TikTok & seasonal store promos',
+    whatItExplains:
+      'Turns still product photos—candles, luxury gift hampers, jewellery, and chocolates—into eye-catching short videos ready for online stores and social feeds.',
+    videoSrc: withBase(
+      'assets/aistudio/Promotion_20261126175545_4f2f4faa.mp4'
+    ),
+    thumbnailSrc: withBase('assets/aistudio/thumbs/online-shops-promo.jpg'),
+    captionsSrc: withBase('assets/aistudio/captions/online-shops-promo.vtt'),
+    aspectRatio: '16:9',
+    industrySlug: 'online-shops',
+  },
+  {
     id: 'gift-set-spotlight',
     title: 'Gift Set Spotlight',
     category: 'Online Shops & Gift Brands',
@@ -1136,7 +1152,11 @@ export const AI_VIDEO_INDUSTRIES: AiVideoIndustryConfig[] = [
     ],
     whatsappUrl:
       'https://wa.me/19139903940?text=Hi%20Raphael%2C%20I%20saw%20your%20online%20shop%20video%20sample%20and%20I%27d%20like%20a%20free%20sample%20for%20my%20business.',
-    videoIds: ['gift-set-spotlight', 'order-by-countdown'],
+    videoIds: [
+      'online-shops-promo',
+      'gift-set-spotlight',
+      'order-by-countdown',
+    ],
     published: true,
   },
   {
