@@ -3,6 +3,7 @@ import websitesBackdrop from '../assets/images/bg_websites_obsidian_179487144835
 import homeBackdrop from '../assets/images/bg_home_obsidian_1794871449160.jpg';
 import contactBackdrop from '../assets/images/bg_contact_obsidian_1794871451107.jpg';
 import { FaqItem, FaqList } from '../components/FaqList';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import {
   HeroEntrance,
   MagneticWrap,
@@ -402,6 +403,9 @@ export function SeoGeoAeoPage() {
           </RevealBlock>
         </div>
       </section>
+
+      {/* Google SEO, GEO & AEO Client Reviews */}
+      <GoogleReviewsSection serviceCategory="SEO, GEO & AEO" />
     </div>
   );
 }

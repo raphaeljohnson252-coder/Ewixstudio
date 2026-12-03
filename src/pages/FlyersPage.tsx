@@ -5,6 +5,7 @@ import flyerSpreadBackdrop from '../assets/images/bg_flyer_editorial_spread_1794
 import flyersBackdrop from '../assets/images/bg_flyers_obsidian_1794871450441.jpg';
 import { FaqItem, FaqList } from '../components/FaqList';
 import { FlyerLightbox } from '../components/FlyerLightbox';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import {
   HeroEntrance,
   MagneticWrap,
@@ -288,6 +289,10 @@ export function FlyersPage() {
           </RevealBlock>
         </div>
       </section>
+
+      {/* Flyers & Print Client Reviews */}
+      <GoogleReviewsSection serviceCategory="Flyers & Print" />
+
       <FlyerLightbox
         flyer={selectedFlyer}
         onClose={() => setSelectedFlyer(null)}

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowRight, Check, Mail, Maximize2 } from 'lucide-react';
 import videosBackdrop from '../assets/images/bg_videos_obsidian_1794871450112.jpg';
 import { FaqItem, FaqList } from '../components/FaqList';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import {
   HeroEntrance,
   MagneticWrap,
@@ -400,6 +401,9 @@ export function AiVideosPage() {
           </RevealBlock>
         </div>
       </section>
+
+      {/* AI Videos Client Reviews */}
+      <GoogleReviewsSection serviceCategory="AI Videos" />
 
       <VideoLightbox
         video={selectedVideo}

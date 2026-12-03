@@ -6,6 +6,7 @@ import dentalBackdrop from '../assets/images/bg_industry_dental_wellness_1794878
 import websitesBackdrop from '../assets/images/bg_websites_obsidian_1794871448351.jpg';
 import homeBackdrop from '../assets/images/bg_home_obsidian_1794871449160.jpg';
 import { FaqItem, FaqList } from '../components/FaqList';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import {
   HeroEntrance,
   MagneticWrap,
@@ -380,6 +381,9 @@ export function WebsitesPage() {
           </RevealBlock>
         </div>
       </section>
+
+      {/* Websites Client Reviews */}
+      <GoogleReviewsSection serviceCategory="Websites" />
 
       <ProjectLightbox
         project={selectedProject}

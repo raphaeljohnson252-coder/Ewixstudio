@@ -155,13 +155,60 @@ function getInitials(name: string): string {
 
 interface GoogleReviewsSectionProps {
   items?: TestimonialData[];
+  serviceCategory?: ReviewServiceCategory;
 }
 
+const SERVICE_COPY: Record<
+  ReviewServiceCategory,
+  {
+    badge: string;
+    heading: string;
+    subtitle: string;
+    profileSubtitle: string;
+  }
+> = {
+  Websites: {
+    badge: 'Websites',
+    heading: 'What our website clients say on Google',
+    subtitle: 'Verified feedback from clinics, studios, and businesses we built sites for',
+    profileSubtitle: 'Website Design & Mobile Booking Sites',
+  },
+  'Flyers & Print': {
+    badge: 'Flyers & Print',
+    heading: 'What our flyers & print clients say on Google',
+    subtitle: 'Verified feedback on print-ready flyers, posters, and clinic handouts',
+    profileSubtitle: 'Healthcare Flyers, Posters & Print Handouts',
+  },
+  'AI Videos': {
+    badge: 'AI Videos',
+    heading: 'What our AI video clients say on Google',
+    subtitle: 'Verified feedback on short captioned explainers, menu reels, and product clips',
+    profileSubtitle: 'Short Captioned AI Explainer & Promo Videos',
+  },
+  'SEO, GEO & AEO': {
+    badge: 'Google SEO, GEO & AEO',
+    heading: 'What our Google SEO, GEO & AEO clients say',
+    subtitle: 'Verified feedback from businesses ranking on Google Search, Maps, and AI tools',
+    profileSubtitle: 'Google SEO, GEO & AEO Visibility Services',
+  },
+};
+
 export function GoogleReviewsSection({
-  items = GOOGLE_REVIEWS,
+  items,
+  serviceCategory,
 }: GoogleReviewsSectionProps) {
   const shouldReduceMotion = useReducedMotion();
-  const [reviews, setReviews] = useState<TestimonialData[]>(items);
+  const initialReviews = useMemo(() => {
+    if (items) return items;
+    if (serviceCategory) {
+      return GOOGLE_REVIEWS.filter(
+        (review) => review.serviceCategory === serviceCategory
+      );
+    }
+    return GOOGLE_REVIEWS;
+  }, [items, serviceCategory]);
+
+  const [reviews, setReviews] = useState<TestimonialData[]>(initialReviews);
   const [activeFilter, setActiveFilter] = useState<FilterKey>('All');
   const [starFilter, setStarFilter] = useState<number | null>(null);
   const [sortBy, setSortBy] = useState<SortKey>('relevant');
@@ -177,11 +224,22 @@ export function GoogleReviewsSection({
   const [draftBusiness, setDraftBusiness] = useState('');
   const [draftCity, setDraftCity] = useState('');
   const [draftRegion, setDraftRegion] = useState<ReviewRegion>('International');
-  const [draftService, setDraftService] =
-    useState<ReviewServiceCategory>('Websites');
+  const [draftService, setDraftService] = useState<ReviewServiceCategory>(
+    serviceCategory ?? 'Websites'
+  );
   const [draftQuote, setDraftQuote] = useState('');
   const [formError, setFormError] = useState('');
   const [submittedNotice, setSubmittedNotice] = useState(false);
+
+  useEffect(() => {
+    setReviews(initialReviews);
+    setActiveFilter('All');
+    setStarFilter(null);
+    setVisibleCount(INITIAL_VISIBLE_COUNT);
+    if (serviceCategory) {
+      setDraftService(serviceCategory);
+    }
+  }, [initialReviews, serviceCategory]);
 
   useEffect(() => {
     if (!isComposerOpen) return;
@@ -337,20 +395,32 @@ export function GoogleReviewsSection({
     window.setTimeout(() => setSubmittedNotice(false), 5000);
   };
 
-  const filterKeys: FilterKey[] = [
-    'All',
-    'Nigeria',
-    'International',
-    'Websites',
-    'AI Videos',
-    'Flyers & Print',
-    'SEO, GEO & AEO',
-  ];
+  const filterKeys: FilterKey[] = serviceCategory
+    ? ['All', 'Nigeria', 'International']
+    : [
+        'All',
+        'Nigeria',
+        'International',
+        'Websites',
+        'AI Videos',
+        'Flyers & Print',
+        'SEO, GEO & AEO',
+      ];
+
+  const sectionCopy = serviceCategory
+    ? SERVICE_COPY[serviceCategory]
+    : {
+        badge: 'Worldwide Clients',
+        heading: 'What our clients say on Google',
+        subtitle:
+          'Verified feedback from clinics, restaurants, agencies, and online shops',
+        profileSubtitle: 'Websites, Flyers, AI Videos & Google SEO/GEO/AEO',
+      };
 
   return (
     <section
       id="client-reviews"
-      aria-label="Google reviews for Ewixstudio"
+      aria-label={`Google reviews for ${BUSINESS_NAME}${serviceCategory ? ` ${serviceCategory}` : ''}`}
       className="border-t border-[#DADCE0] bg-white text-[#202124] dark:border-obsidian-border"
     >
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
@@ -361,16 +431,14 @@ export function GoogleReviewsSection({
               <GoogleGIcon className="h-4 w-4 shrink-0" />
               <span>Google Reviews</span>
               <span aria-hidden="true">&middot;</span>
-              <span>Worldwide Clients</span>
+              <span>{sectionCopy.badge}</span>
             </div>
             <h2 className="font-display text-2xl font-bold tracking-tight text-[#202124] text-balance sm:text-3xl">
-              What our clients say on Google
+              {sectionCopy.heading}
             </h2>
           </div>
 
-          <p className="text-sm text-[#5F6368]">
-            Verified feedback from clinics, restaurants, agencies, and online shops
-          </p>
+          <p className="text-sm text-[#5F6368]">{sectionCopy.subtitle}</p>
         </RevealBlock>
 
         {/* Authentic White Google Business Profile Summary Panel */}
@@ -386,7 +454,7 @@ export function GoogleReviewsSection({
                       {BUSINESS_NAME}
                     </p>
                     <p className="text-xs text-[#5F6368]">
-                      Websites, Flyers, AI Videos &amp; Google SEO/GEO/AEO
+                      {sectionCopy.profileSubtitle}
                     </p>
                   </div>
                 </div>
