@@ -44,7 +44,7 @@ const HOW_IT_WORKS_STEPS = [
   {
     number: '2.',
     title: 'Quote',
-    text: 'We discuss your requirements and send a clear custom quote in US dollars, so you only pay for what you need.',
+    text: 'Message me for a quote once we discuss your requirements.',
   },
   {
     number: '3.',
@@ -140,7 +140,7 @@ export function AiVideoIndustryPage({ industry }: AiVideoIndustryPageProps) {
                     service="AI Videos"
                     className="inline-flex min-h-11 items-center justify-center rounded-lg border border-ivory-border bg-white/90 px-6 py-3 text-sm font-medium text-ink whitespace-nowrap shrink-0 transition-all duration-200 hover:-translate-y-0.5 hover:border-champagne hover:text-champagne-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne dark:border-obsidian-border-strong dark:bg-obsidian-surface/85 dark:text-[#F5F4F0] dark:hover:border-champagne-light dark:hover:text-champagne-light"
                   >
-                    Get a quote
+                    Message me for a quote
                   </RouteLink>
                 </div>
               </ParallaxText>

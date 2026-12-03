@@ -26,21 +26,21 @@ export const ROUTE_SEO: Record<RoutePath, RouteSeoMeta> = {
   '/websites': {
     title: 'Websites for Health & Businesses — Ewixstudio',
     description:
-      'Clear, mobile-friendly websites with booking and contact buttons, tailored to your requirements. Request a free homepage mockup and custom quote from Ewixstudio.',
+      'Clear, mobile-friendly websites with booking and contact buttons, tailored to your requirements. Request a free homepage mockup or message me for a quote.',
     keywords:
       'Ewixstudio websites, clinic website design, diabetes practice website, booking website design, business websites worldwide',
   },
   '/flyers-and-print': {
     title: 'Healthcare Flyers & Print Design — Ewixstudio',
     description:
-      'Print-ready flyers, posters and clinic handouts matched to your brand colours and approved wording. Email Ewixstudio for a free mockup and custom quote.',
+      'Print-ready flyers, posters and clinic handouts matched to your brand colours and approved wording. Message me for a quote or a free mockup.',
     keywords:
       'Ewixstudio flyers, healthcare flyer design, clinic handout design, A4 medical flyer, print and social flyer design',
   },
   '/ai-videos': {
     title: 'Short AI Explainer & Promo Videos — Ewixstudio',
     description:
-      '15 to 60 second captioned AI promo videos for health clinics, cafes, real estate and online stores worldwide. Request a free sample and custom quote.',
+      '15 to 60 second captioned AI promo videos for health clinics, cafes, real estate and online stores worldwide. Request a free sample or message me for a quote.',
     keywords:
       'Ewixstudio AI videos, short AI promo videos, captioned explainer videos, business social video ads, vertical and horizontal video clips',
   },
@@ -88,7 +88,7 @@ export const ROUTE_SEO: Record<RoutePath, RouteSeoMeta> = {
   '/seo-geo-aeo': {
     title: 'Google SEO, GEO & AEO Services — Ewixstudio',
     description:
-      "Rank higher on Google Search, Google Maps, and AI answer engines with Ewixstudio's Google SEO, GEO & AEO service. Request a free review and custom quote worldwide.",
+      "Rank higher on Google Search, Google Maps, and AI answer engines with Ewixstudio's Google SEO, GEO & AEO service. Request a free visibility check or message me for a quote.",
     keywords:
       'Google SEO, GEO, AEO, generative engine optimization, answer engine optimization, Google ranking service, AI search visibility, Ewixstudio SEO',
   },

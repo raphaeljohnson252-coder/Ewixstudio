@@ -46,9 +46,9 @@ const CATEGORIES: WebsiteCategory[] = [
 
 const QUESTIONS: FaqItem[] = [
   {
-    question: 'How much does it cost?',
+    question: 'How do I get a quote?',
     answer:
-      "Pricing depends on the size and scope of your website. We'll discuss your requirements and send you a clear custom quote in US dollars after your free mockup. No obligation.",
+      'Message me for a quote—share your website link or idea and we will discuss your requirements.',
   },
   {
     question: 'Can you use our own wording and photos?',
@@ -160,13 +160,10 @@ export function WebsitesPage() {
               <SpotlightCard className="flex flex-col justify-between rounded-xl border border-ivory-border bg-ivory p-7 lg:col-span-5 dark:border-obsidian-border dark:bg-obsidian">
                 <div className="relative z-10 space-y-4">
                   <h3 className="font-display text-lg font-semibold text-ink dark:text-[#F5F4F0]">
-                    Quotes &amp; turnaround
+                    Message me for a quote
                   </h3>
                   <p className="text-base leading-relaxed text-ink-muted dark:text-[#C8C6BE]">
-                    Every project receives a custom fixed quote after we discuss your requirements and share your free homepage mockup, so you only pay for what you need.
-                  </p>
-                  <p className="text-xs text-ink-muted dark:text-[#96948C]">
-                    Fixed quotes provided in US dollars.
+                    Message me for a quote. Share your website link or idea and we&apos;ll discuss what you need.
                   </p>
                   <p className="text-sm font-medium text-ink dark:text-[#F5F4F0]">
                     Turnaround:{' '}
@@ -183,7 +180,7 @@ export function WebsitesPage() {
                       service="Websites"
                       className="luxury-shimmer-btn inline-flex min-h-11 items-center justify-center rounded-lg bg-champagne px-6 py-3 text-sm font-semibold text-obsidian whitespace-nowrap shrink-0 transition-all duration-150 hover:bg-champagne-light active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne"
                     >
-                      Get a quote
+                      Message me for a quote
                     </RouteLink>
                   </MagneticWrap>
                 </div>

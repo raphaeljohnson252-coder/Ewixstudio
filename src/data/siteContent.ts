@@ -277,7 +277,7 @@ export const HEALTH_TESTIMONIALS: TestimonialData[] = [
   {
     id: 'daniel-alvarez-miami',
     quote:
-      'Fast communication, honest US$ pricing, and zero fluff. Ewixstudio handled our Google SEO, GEO, and AEO structure alongside our homepage rebuild—we now rank on the first page of Google for our core Miami preventive care searches and show up in AI search answers too.',
+      'Fast communication, straightforward service, and zero fluff. Ewixstudio handled our Google SEO, GEO, and AEO structure alongside our homepage rebuild—we now rank on the first page of Google for our core Miami preventive care searches and show up in AI search answers too.',
     clientName: 'Daniel Alvarez',
     role: 'Practice Administrator',
     business: 'Biscayne Preventive Health',
@@ -397,7 +397,7 @@ export const HEALTH_TESTIMONIALS: TestimonialData[] = [
   {
     id: 'sadiq-abdullahi-abuja',
     quote:
-      'Ewixstudio handled our Google SEO, GEO, and AEO optimization plus a 20-second skincare promo clip. Our store started ranking for high-intent buyers in Abuja and the UK, bringing noticeably higher-value orders without extra ad spend. Worth every dollar.',
+      'Ewixstudio handled our Google SEO, GEO, and AEO optimization plus a 20-second skincare promo clip. Our store started ranking for high-intent buyers in Abuja and the UK, bringing noticeably higher-value orders without extra ad spend. Really pleased with the results.',
     clientName: 'Sadiq Abdullahi',
     role: 'Co-Founder',
     business: 'Noor Botanicals Skincare',
@@ -479,7 +479,7 @@ export const HEALTH_TESTIMONIALS: TestimonialData[] = [
   {
     id: 'babatunde-adesina-lagos-seo',
     quote:
-      'No agency buzzwords and no bloated monthly retainer. Ewixstudio showed us exactly why our firm was invisible on Google Search Console, added Organization and Service schema, and turned vague copy into clear commercial practice pages. Corporate clients in Lekki and Ikoyi now reach out directly after finding us on Google.',
+      'No agency buzzwords and zero fluff. Ewixstudio showed us exactly why our firm was invisible on Google Search Console, added Organization and Service schema, and turned vague copy into clear commercial practice pages. Corporate clients in Lekki and Ikoyi now reach out directly after finding us on Google.',
     clientName: 'Babatunde Adesina',
     role: 'Managing Partner',
     business: 'Crestline Commercial Chambers',
@@ -522,7 +522,7 @@ export const HEALTH_TESTIMONIALS: TestimonialData[] = [
   {
     id: 'tariq-al-mansoor-dubai-seo',
     quote:
-      'Very thorough technical SEO and GEO setup. Our legacy CMS needed manual sitemap and canonical fixes which added two extra days to delivery, but communication stayed clear the entire time and our advisory pages now rank strongly for international property searches without any ongoing retainer.',
+      'Very thorough technical SEO and GEO setup. Our legacy CMS needed manual sitemap and canonical fixes which added two extra days to delivery, but communication stayed clear the entire time and our advisory pages now rank strongly for international property searches with clean handover notes.',
     clientName: 'Tariq Al-Mansoor',
     role: 'Operations Director',
     business: 'Meridian Luxury Property Advisory',
@@ -1416,7 +1416,7 @@ export const AI_VIDEO_INDUSTRIES: AiVideoIndustryConfig[] = [
       {
         number: '2.',
         title: 'Quote',
-        text: 'If you like it, I send a fixed quote in US dollars.',
+        text: 'Message me for a quote once we discuss your product and idea.',
       },
       {
         number: '3.',

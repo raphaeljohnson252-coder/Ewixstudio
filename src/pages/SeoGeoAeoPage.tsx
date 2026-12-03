@@ -107,9 +107,9 @@ const QUESTIONS: FaqItem[] = [
       'No—the examples above are sample previews showing the exact before-and-after setup we build for a business website. Every real project is tailored to your own business name, services, location, and customers.',
   },
   {
-    question: 'How much does Google SEO, GEO & AEO cost?',
+    question: 'How do I get a quote for Google SEO, GEO & AEO?',
     answer:
-      "After checking your website and discussing your requirements, we send a clear custom fixed quote in US dollars based on how many pages you have and what needs work.",
+      'Message me for a quote—send your website link and I will review it and reply after we discuss your requirements.',
   },
   {
     question: 'Can you work on a website I already have?',
@@ -289,13 +289,10 @@ export function SeoGeoAeoPage() {
               <SpotlightCard className="flex flex-col justify-between rounded-xl border border-ivory-border bg-ivory p-7 lg:col-span-5 dark:border-obsidian-border dark:bg-obsidian">
                 <div className="relative z-10 space-y-4">
                   <h3 className="font-display text-lg font-semibold text-ink dark:text-[#F5F4F0]">
-                    Custom quotes, turnaround &amp; free check
+                    Message me for a quote
                   </h3>
                   <p className="text-base leading-relaxed text-ink-muted dark:text-[#C8C6BE]">
-                    Send us your website link or business name—we&apos;ll review it for free, discuss your requirements, and reply with a clear custom fixed quote and no hidden monthly retainers.
-                  </p>
-                  <p className="text-xs text-ink-muted dark:text-[#96948C]">
-                    Fixed quotes provided in US dollars.
+                    Send me your website link or business name for a free visibility check, or message me for a quote.
                   </p>
                   <p className="text-sm font-medium text-ink dark:text-[#F5F4F0]">
                     Turnaround:{' '}

@@ -41,7 +41,7 @@ const SERVICES = [
     index: '01',
     title: 'Websites',
     description: 'Clear, fast sites with booking or ordering buttons.',
-    price: 'Custom quote',
+    quoteLabel: 'Message me for a quote',
     turnaround: SERVICE_TURNAROUNDS.websites,
     button: 'See website work',
     to: '/websites' as RoutePath,
@@ -50,7 +50,7 @@ const SERVICES = [
     index: '02',
     title: 'Flyers & Print',
     description: 'Flyers, posters and handouts that match your brand.',
-    price: 'Custom quote',
+    quoteLabel: 'Message me for a quote',
     turnaround: SERVICE_TURNAROUNDS.flyers,
     button: 'See flyer work',
     to: '/flyers-and-print' as RoutePath,
@@ -59,7 +59,7 @@ const SERVICES = [
     index: '03',
     title: 'AI Videos',
     description: 'Short explainers and social clips in plain language.',
-    price: 'Custom quote',
+    quoteLabel: 'Message me for a quote',
     turnaround: SERVICE_TURNAROUNDS.videos,
     button: 'See video work',
     to: '/ai-videos' as RoutePath,
@@ -69,7 +69,7 @@ const SERVICES = [
     title: 'Google SEO, GEO & AEO',
     description:
       'Get visible to higher-value clients, rank on Google, and show up in AI search answers.',
-    price: 'Custom quote',
+    quoteLabel: 'Message me for a quote',
     turnaround: SERVICE_TURNAROUNDS.seo,
     button: 'See SEO examples',
     to: '/seo-geo-aeo' as RoutePath,
@@ -85,7 +85,7 @@ const STEPS = [
   {
     number: '02',
     title: 'Quote',
-    text: 'After a short discovery exchange, we send a fixed quote for the whole project, so you know the cost before we begin.',
+    text: 'Message me for a quote after a short chat about what you need.',
   },
   {
     number: '03',
@@ -234,10 +234,10 @@ export function HomePage() {
                       {service.description}
                     </p>
                     <p className="font-mono-data pt-1 text-sm font-medium text-ink dark:text-[#E6C86E]">
-                      {service.price} &middot; {service.turnaround}
+                      {service.quoteLabel}
                     </p>
                     <p className="text-xs text-ink-muted dark:text-[#96948C]">
-                      Quoted in US dollars after we discuss your requirements.
+                      Typical turnaround: {service.turnaround}
                     </p>
                   </div>
 
@@ -521,23 +521,23 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Clear Minimum Pricing & About Ewixstudio */}
+      {/* Services Turnaround & About Ewixstudio */}
       <section className="cv-auto border-t border-ivory-border bg-white dark:border-obsidian-border dark:bg-obsidian-surface">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
           <RevealBlock>
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
-              {/* Left 7 cols: Transparent Minimum Pricing Table */}
+              {/* Left 7 cols: Services & Quote Enquiry */}
               <SpotlightCard className="flex flex-col justify-between rounded-xl border border-ivory-border bg-ivory p-7 sm:p-9 lg:col-span-7 dark:border-obsidian-border dark:bg-obsidian">
                 <div className="relative z-10 space-y-5">
                   <div className="space-y-2">
                     <p className="font-mono-data text-xs tracking-wider text-champagne-deep uppercase dark:text-champagne-light">
-                      Custom quotes
+                      Message me for a quote
                     </p>
                     <h2 className="font-display text-2xl font-bold tracking-tight text-ink text-balance dark:text-[#F5F4F0]">
-                      Tailored to your needs, fixed quotes up front
+                      Tailored to your project—message me for a quote
                     </h2>
                     <p className="text-sm leading-relaxed text-ink-muted dark:text-[#C8C6BE]">
-                      Every project starts with a free homepage mockup, sample or visibility check—then we discuss your requirements and send a custom fixed quote in US dollars before any work begins.
+                      Every project starts with a free homepage mockup, sample or visibility check. Message me with your requirements for a quote.
                     </p>
                   </div>
 
@@ -578,7 +578,7 @@ export function HomePage() {
                         </div>
                         <div className="flex shrink-0 items-center gap-3 sm:flex-col sm:items-end sm:gap-0.5">
                           <span className="font-mono-data text-sm font-semibold text-ink dark:text-champagne-light">
-                            Custom quote
+                            Message me for a quote
                           </span>
                           <span className="font-mono-data text-xs text-ink-muted dark:text-[#96948C]">
                             {row.turnaround}
@@ -595,7 +595,7 @@ export function HomePage() {
                       to="/contact"
                       className="luxury-shimmer-btn inline-flex min-h-11 items-center justify-center rounded-lg bg-champagne px-5 py-3 text-sm font-semibold text-obsidian whitespace-nowrap shrink-0 transition-all duration-150 hover:bg-champagne-light active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne"
                     >
-                      Get a fixed quote
+                      Message me for a quote
                     </RouteLink>
                   </MagneticWrap>
                   <a
@@ -617,7 +617,7 @@ export function HomePage() {
                     About {BUSINESS_NAME}
                   </p>
                   <h2 className="font-display text-2xl font-bold tracking-tight text-ink text-balance dark:text-[#F5F4F0]">
-                    Direct studio work—no agency layers or bloated retainers
+                    Direct studio work—no agency layers or middlemen
                   </h2>
                   <p className="text-sm leading-relaxed text-ink-muted sm:text-base dark:text-[#C8C6BE]">
                     {BUSINESS_NAME} is an independent creative studio helping clinics, health businesses, restaurants, real estate advisors, and online brands look credible online and get found on Google.

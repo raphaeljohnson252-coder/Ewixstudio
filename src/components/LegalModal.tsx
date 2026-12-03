@@ -127,10 +127,10 @@ export function LegalModal({ activeDoc, onClose }: LegalModalProps) {
                   </p>
                   <div className="space-y-2">
                     <h3 className="font-display text-base font-semibold text-ink dark:text-[#F5F4F0]">
-                      1. Quotes &amp; minimum pricing
+                      1. Project quotes
                     </h3>
                     <p>
-                      Starting prices displayed on this website (in US dollars) represent minimum project rates. Every project receives a clear, written fixed quote after reviewing your scope—there are no hidden charges or automatic monthly retainers unless specifically requested.
+                      No prices are listed on this website. Please message me for a quote—every quote is provided directly after discussing your project requirements.
                     </p>
                   </div>
                   <div className="space-y-2">

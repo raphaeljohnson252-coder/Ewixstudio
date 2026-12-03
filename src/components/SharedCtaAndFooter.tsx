@@ -51,7 +51,7 @@ export function SharedCtaAndFooter() {
                   Ready to talk?
                 </h2>
                 <p className="text-base leading-relaxed text-ink-muted sm:text-lg dark:text-[#C8C6BE]">
-                  Message us on WhatsApp or email your website link—we&apos;ll reply with a free homepage mockup and a clear fixed quote.
+                  Message me for a quote on WhatsApp or email your website link—I&apos;ll reply with a free homepage mockup after we discuss what you need.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-3 shrink-0">
