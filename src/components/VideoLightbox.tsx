@@ -78,7 +78,13 @@ export function VideoLightbox({ video, onClose }: VideoLightboxProps) {
 
             {/* Video player */}
             <div className="bg-black p-3 sm:p-5">
-              <div className="aspect-video w-full overflow-hidden rounded-lg border border-obsidian-border bg-black">
+              <div
+                className={
+                  video.aspectRatio === '9:16'
+                    ? 'mx-auto aspect-[9/16] max-h-[62vh] w-auto overflow-hidden rounded-lg border border-obsidian-border bg-black'
+                    : 'aspect-video w-full overflow-hidden rounded-lg border border-obsidian-border bg-black'
+                }
+              >
                 <video
                   key={video.id}
                   src={video.videoSrc}
@@ -108,7 +114,7 @@ export function VideoLightbox({ video, onClose }: VideoLightboxProps) {
                 className="luxury-shimmer-btn inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg bg-champagne px-5 py-2.5 text-sm font-semibold text-obsidian whitespace-nowrap transition-colors duration-150 hover:bg-champagne-light active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>Want a video like this? Email us</span>
+                <span>Message me for a quote</span>
               </a>
             </div>
           </motion.div>

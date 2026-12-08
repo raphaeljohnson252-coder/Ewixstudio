@@ -1289,6 +1289,54 @@ export const VIDEO_SAMPLES: VideoSample[] = [
   },
 ];
 
+export const SANTA_VIDEO_SAMPLES: VideoSample[] = [
+  {
+    id: 'santa-message-sophie',
+    title: 'Personalised Santa Video — Sophie',
+    category: 'Christmas Special · Personalised Santa',
+    length: '10s',
+    whereUsed: 'WhatsApp gifts, family surprises, Instagram Reels & TikTok',
+    whatItExplains:
+      "Warm fireside North Pole greeting where Santa calls Sophie by name, checks his Nice List scroll, praises her kindness, and mentions the teddy bear she's wishing for.",
+    videoSrc: withBase(
+      'assets/aistudio/Santa_writes_letter_to_Sophie_5407e7b9_ba6b42a7.mp4'
+    ),
+    thumbnailSrc: withBase('assets/aistudio/thumbs/santa-message-sophie.jpg'),
+    captionsSrc: withBase('assets/aistudio/captions/santa-message-sophie.vtt'),
+    aspectRatio: '9:16',
+  },
+  {
+    id: 'santa-message-ethan',
+    title: 'Personalised Santa Video — Ethan',
+    category: 'Christmas Special · Personalised Santa',
+    length: '10s',
+    whereUsed: 'Family Christmas greetings, holiday promos & vertical social feeds',
+    whatItExplains:
+      'Festive fireplace greeting with Santa opening his glowing Nice List book, speaking directly to Ethan by name, and wishing him a joyful Merry Christmas.',
+    videoSrc: withBase(
+      'assets/aistudio/Santa_Claus_greeting_Ethan_b9ff5f13_e25c79c7.mp4'
+    ),
+    thumbnailSrc: withBase('assets/aistudio/thumbs/santa-message-ethan.jpg'),
+    captionsSrc: withBase('assets/aistudio/captions/santa-message-ethan.vtt'),
+    aspectRatio: '9:16',
+  },
+  {
+    id: 'santa-message-daniel',
+    title: 'Personalised Santa Video — Daniel',
+    category: 'Christmas Special · Personalised Santa',
+    length: '10s',
+    whereUsed: 'Personalised Christmas gifts, Reels, TikTok & festive campaigns',
+    whatItExplains:
+      'Cosy North Pole desk scene featuring a handwritten letter for Daniel, candy cane cheer, and a heartfelt Christmas message directly from Santa and his parents.',
+    videoSrc: withBase(
+      'assets/aistudio/Creating_Santa_Claus_video_message_6c532d20_9cdd3b65.mp4'
+    ),
+    thumbnailSrc: withBase('assets/aistudio/thumbs/santa-message-daniel.jpg'),
+    captionsSrc: withBase('assets/aistudio/captions/santa-message-daniel.vtt'),
+    aspectRatio: '9:16',
+  },
+];
+
 export interface AiVideoIndustryConfig {
   slug: AiVideoIndustrySlug;
   path: `/ai-videos/${AiVideoIndustrySlug}`;

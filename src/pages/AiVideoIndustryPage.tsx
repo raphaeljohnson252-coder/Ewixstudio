@@ -5,6 +5,7 @@ import festiveGiftsBackdrop from '../assets/images/bg_festive_gifts_obsidian_179
 import festiveWinterShopBackdrop from '../assets/images/bg_festive_winter_shop_obsidian_1795565475059.jpg';
 import videosBackdrop from '../assets/images/bg_videos_obsidian_1794871450112.jpg';
 import { FestiveSnowfall } from '../components/FestiveSnowfall';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import {
   HeroEntrance,
   MagneticWrap,
@@ -450,6 +451,9 @@ export function AiVideoIndustryPage({ industry }: AiVideoIndustryPageProps) {
           </RevealBlock>
         </div>
       </section>
+
+      {/* AI Videos Client Reviews */}
+      <GoogleReviewsSection serviceCategory="AI Videos" />
 
       <VideoLightbox
         video={selectedVideo}
