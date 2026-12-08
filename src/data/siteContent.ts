@@ -116,6 +116,7 @@ export interface TestimonialData {
   isLocalGuide?: boolean;
   avatarColor: string;
   helpfulCount: number;
+  source?: 'Google' | 'Fiverr';
   ownerResponse?: {
     text: string;
     relativeTime: string;
@@ -126,6 +127,66 @@ export interface TestimonialData {
 export const REAL_TESTIMONIAL: TestimonialData | null = null;
 
 export const HEALTH_TESTIMONIALS: TestimonialData[] = [
+  {
+    id: 'ralpheyboynyc-fiverr-ai-video',
+    quote:
+      'Awesome, will use this person again. Quick responsiveness. Professionalism of work.',
+    clientName: 'ralpheyboynyc',
+    role: 'Verified Buyer',
+    business: 'Fiverr Client',
+    specialty: 'AI Videos',
+    service: 'AI Videos',
+    serviceCategory: 'AI Videos',
+    region: 'International',
+    city: 'International',
+    rating: 5,
+    relativeTime: 'Dec 2026',
+    daysAgo: 1,
+    reviewerReviewCount: 1,
+    avatarColor: '#1DBF73',
+    helpfulCount: 0,
+    source: 'Fiverr',
+  },
+  {
+    id: 'talal-rawandl-fiverr-ai-video-1',
+    quote:
+      'The seller was responsive and handled all requirements thoroughly. I have no hesitation in recommending them as both professional and sincere.',
+    clientName: 'Talal Rawandl',
+    role: 'Repeat Buyer',
+    business: 'Fiverr Client',
+    specialty: 'AI Videos',
+    service: 'AI Videos',
+    serviceCategory: 'AI Videos',
+    region: 'International',
+    city: 'International',
+    rating: 4,
+    relativeTime: 'Dec 2026',
+    daysAgo: 2,
+    reviewerReviewCount: 2,
+    avatarColor: '#179E5F',
+    helpfulCount: 0,
+    source: 'Fiverr',
+  },
+  {
+    id: 'talal-rawandl-fiverr-ai-video-2',
+    quote:
+      'The seller fully understood the requirements and delivered exactly as requested. I have no hesitation in recommending their services and will definitely return for future orders.',
+    clientName: 'Talal Rawandl',
+    role: 'Repeat Buyer',
+    business: 'Fiverr Client',
+    specialty: 'AI Videos',
+    service: 'AI Videos',
+    serviceCategory: 'AI Videos',
+    region: 'International',
+    city: 'International',
+    rating: 4,
+    relativeTime: 'Dec 2026',
+    daysAgo: 3,
+    reviewerReviewCount: 2,
+    avatarColor: '#14824E',
+    helpfulCount: 0,
+    source: 'Fiverr',
+  },
   {
     id: 'chinedu-eze-lagos',
     quote:

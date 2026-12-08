@@ -69,6 +69,18 @@ function GoogleGIcon({ className = 'h-5 w-5' }: { className?: string }) {
   );
 }
 
+function FiverrBadgeIcon({ className = 'h-5 w-5' }: { className?: string }) {
+  return (
+    <span
+      aria-label="Fiverr"
+      title="Fiverr review"
+      className={`inline-flex items-center justify-center rounded-full bg-[#1DBF73] font-display text-[10px] font-bold tracking-tight text-white select-none ${className}`}
+    >
+      fi
+    </span>
+  );
+}
+
 function GoogleStar({
   filled,
   half = false,
@@ -181,8 +193,8 @@ const SERVICE_COPY: Record<
   },
   'AI Videos': {
     badge: 'AI Videos',
-    heading: 'What our AI video clients say on Google',
-    subtitle: 'Verified feedback on short captioned explainers, menu reels, and product clips',
+    heading: 'What our AI video clients say',
+    subtitle: 'Client feedback from Google and Fiverr on short captioned explainers, reels, and promo clips',
     profileSubtitle: 'Short Captioned AI Explainer & Promo Videos',
   },
   'SEO, GEO & AEO': {
@@ -469,7 +481,10 @@ export function GoogleReviewsSection({
                       sizeClass="h-5 w-5"
                     />
                     <p className="text-xs text-[#5F6368] tabular-nums">
-                      Based on {ratingStats.total} Google reviews
+                      Based on {ratingStats.total}{' '}
+                      {reviews.some((r) => r.source === 'Fiverr')
+                        ? 'Google & Fiverr reviews'
+                        : 'Google reviews'}
                     </p>
                   </div>
                 </div>
@@ -706,19 +721,29 @@ export function GoogleReviewsSection({
                             {review.clientName}
                           </h3>
                           <p className="truncate text-xs text-[#5F6368]">
-                            {review.isLocalGuide ? 'Local Guide · ' : ''}
-                            <span className="tabular-nums">
-                              {review.reviewerReviewCount}{' '}
-                              {review.reviewerReviewCount === 1
-                                ? 'review'
-                                : 'reviews'}
-                            </span>{' '}
-                            &middot; {review.city}
+                            {review.source === 'Fiverr' ? (
+                              <>Fiverr Verified &middot; {review.city}</>
+                            ) : (
+                              <>
+                                {review.isLocalGuide ? 'Local Guide · ' : ''}
+                                <span className="tabular-nums">
+                                  {review.reviewerReviewCount}{' '}
+                                  {review.reviewerReviewCount === 1
+                                    ? 'review'
+                                    : 'reviews'}
+                                </span>{' '}
+                                &middot; {review.city}
+                              </>
+                            )}
                           </p>
                         </div>
                       </div>
 
-                      <GoogleGIcon className="mt-0.5 h-4 w-4 shrink-0" />
+                      {review.source === 'Fiverr' ? (
+                        <FiverrBadgeIcon className="mt-0.5 h-5 w-5 shrink-0" />
+                      ) : (
+                        <GoogleGIcon className="mt-0.5 h-4 w-4 shrink-0" />
+                      )}
                     </div>
 
                     {/* Stars + Relative Date + Service */}
@@ -797,7 +822,9 @@ export function GoogleReviewsSection({
                     </button>
 
                     <span className="text-xs text-[#5F6368]">
-                      Posted on Google
+                      {review.source === 'Fiverr'
+                        ? 'Posted on Fiverr'
+                        : 'Posted on Google'}
                     </span>
                   </div>
                 </article>
